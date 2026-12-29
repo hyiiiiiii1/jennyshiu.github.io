@@ -62,8 +62,9 @@ nav a:hover{background-size:100% 2px}
   font-family:'Cormorant Infant',serif;font-weight:700;color:var(--brown);transform:rotate(-12deg);background:rgba(255,253,248,.55);z-index:3;line-height:1.1;font-size:.95rem}
 .stamp small{display:block;font-family:'Jost',sans-serif;font-size:.45rem;letter-spacing:.18em;font-weight:600}
 
-.marquee{background:var(--ink);color:var(--cream);margin-top:80px;padding:12px 20px;text-align:center}
-.marquee div{font-family:'Jost',sans-serif;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;font-weight:500}
+.marquee{background:var(--ink);color:var(--cream);margin-top:80px;padding:22px 20px;text-align:center}
+.marquee div{font-family:'Jost',sans-serif;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;font-weight:500;line-height:2}
+.marquee span{display:block}
 .marquee i{font-style:normal;color:var(--khaki);margin:0 14px}
 @keyframes run{to{transform:translateX(-50%)}}
 @media(prefers-reduced-motion:reduce){.marquee div{animation:none}}
@@ -157,7 +158,9 @@ footer small{display:block;margin-top:60px;opacity:.6}
 </div>
 
 <div class="marquee" aria-hidden="true"><div>
-  Transport<i>✦</i>GIS<i>✦</i>Sustainable Finance<i>✦</i>Policy<i>✦</i>Hong Kong<i>✦</i>GeoAI
+  <span>Transport<i>✦</i>GIS</span>
+  <span>Sustainable Finance<i>✦</i>Policy</span>
+  <span>Hong Kong<i>✦</i>GeoAI</span>
 </div></div>
 
 <section id="work">
