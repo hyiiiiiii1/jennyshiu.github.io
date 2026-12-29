@@ -12,8 +12,8 @@
 :root{
   --white:#FFFDF8;
   --cream:#F3ECDD;
-  --khaki:#C8B58A;
-  --khaki-deep:#A8935F;
+  --khaki:#DDD3BC;
+  --khaki-deep:#B5A583;
   --brown:#7A5A3C;
   --ink:#4A3426;
 }
@@ -53,17 +53,17 @@ nav a:hover{background-size:100% 2px}
 .btn.fill:hover{background:var(--brown);border-color:var(--brown);color:var(--white)}
 
 .desk{position:relative;min-height:440px}
-.polaroid{position:absolute;left:0;top:24px;width:44%;background:var(--white);padding:10px 10px 38px;box-shadow:0 8px 20px rgba(74,52,38,.25);transform:rotate(-5deg);z-index:2}
-.photo{aspect-ratio:3/4;background:var(--khaki-deep);display:grid;place-items:center;text-align:center;color:var(--white);font-family:'Cormorant Infant',serif;font-style:italic;font-weight:600;padding:8px}
-.formpaper{position:absolute;right:0;top:0;width:68%;background:var(--white);padding:22px 22px 26px;box-shadow:0 8px 20px rgba(74,52,38,.2);transform:rotate(2deg);
+.polaroid{position:absolute;left:0;top:24px;width:38%;background:var(--white);padding:10px 10px 38px;box-shadow:0 8px 20px rgba(74,52,38,.25);transform:rotate(-5deg);z-index:2}
+.photo{aspect-ratio:3/4;background:var(--khaki-deep);display:grid;place-items:center;text-align:center;color:var(--ink);font-family:'Cormorant Infant',serif;font-style:italic;font-weight:600;padding:8px}
+.formpaper{position:absolute;right:0;top:20px;width:64%;background:var(--white);padding:22px 20px 28px;box-shadow:0 8px 20px rgba(74,52,38,.2);transform:rotate(2deg);
   background-image:repeating-linear-gradient(0deg,transparent 0 29px,rgba(122,90,60,.18) 29px 30px)}
 .formpaper h3{font-size:1.1rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:10px}
-.row{display:grid;grid-template-columns:110px 1fr;border:1px solid var(--brown);margin-top:-1px;font-size:.82rem;line-height:1.3}
-.row b{padding:6px 8px;font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;border-right:1px solid var(--brown);background:var(--cream);font-weight:600}
-.row span{padding:6px 8px}
-.stamp{position:absolute;right:6%;bottom:6px;width:112px;height:112px;border:3px double var(--brown);border-radius:50%;display:grid;place-items:center;text-align:center;
-  font-family:'Cormorant Infant',serif;font-weight:700;color:var(--brown);transform:rotate(-12deg);background:rgba(255,253,248,.55);z-index:3;line-height:1.1;font-size:1.1rem}
-.stamp small{display:block;font-family:'Jost',sans-serif;font-size:.5rem;letter-spacing:.18em;font-weight:600}
+.row{display:grid;grid-template-columns:92px minmax(0,1fr);border:1px solid var(--brown);margin-top:-1px;font-size:.82rem;line-height:1.3}
+.row b{padding:7px 8px;overflow-wrap:anywhere;font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;border-right:1px solid var(--brown);background:var(--cream);font-weight:600}
+.row span{padding:7px 8px;min-width:0;overflow-wrap:anywhere}
+.stamp{position:absolute;right:-18px;top:-38px;width:92px;height:92px;border:3px double var(--brown);border-radius:50%;display:grid;place-items:center;text-align:center;
+  font-family:'Cormorant Infant',serif;font-weight:700;color:var(--brown);transform:rotate(-12deg);background:rgba(255,253,248,.55);z-index:3;line-height:1.1;font-size:.95rem}
+.stamp small{display:block;font-family:'Jost',sans-serif;font-size:.45rem;letter-spacing:.18em;font-weight:600}
 
 /* marquee */
 .marquee{background:var(--ink);color:var(--cream);overflow:hidden;white-space:nowrap;margin-top:80px;padding:14px 0}
@@ -82,7 +82,7 @@ section{padding:90px 0 20px}
 .case{display:block;text-decoration:none;color:inherit;position:relative;transition:transform .3s}
 .case:hover{transform:translateY(-6px) rotate(-.5deg)}
 .case .folder{margin-top:30px;padding:22px 22px 24px}
-.case .thumb{aspect-ratio:4/3;background:var(--khaki-deep);color:var(--white);display:grid;place-items:center;font-family:'Cormorant Infant',serif;font-style:italic;font-weight:600;transform:rotate(-1.5deg);box-shadow:0 6px 14px rgba(74,52,38,.25);border:6px solid var(--white)}
+.case .thumb{aspect-ratio:4/3;background:var(--khaki-deep);color:var(--ink);display:grid;place-items:center;font-family:'Cormorant Infant',serif;font-style:italic;font-weight:600;transform:rotate(-1.5deg);box-shadow:0 6px 14px rgba(74,52,38,.25);border:6px solid var(--white)}
 .case h3{font-size:1.7rem;margin:18px 0 6px}
 .case p{font-size:.95rem}
 .case .clip{right:26px;top:-14px;transform:rotate(8deg)}
@@ -93,7 +93,7 @@ section{padding:90px 0 20px}
 .note{position:relative;background:var(--cream);padding:34px 26px 28px;box-shadow:0 6px 16px rgba(74,52,38,.15);
   background-image:repeating-linear-gradient(0deg,transparent 0 31px,rgba(122,90,60,.14) 31px 32px)}
 .note:nth-child(odd){transform:rotate(-1deg)} .note:nth-child(even){transform:rotate(1deg)}
-.note::before{content:"";position:absolute;left:50%;top:-12px;width:90px;height:26px;margin-left:-45px;background:rgba(200,181,138,.75);transform:rotate(-2deg)}
+.note::before{content:"";position:absolute;left:50%;top:-12px;width:90px;height:26px;margin-left:-45px;background:rgba(181,165,131,.6);transform:rotate(-2deg)}
 .note h3{font-size:1.5rem;margin:8px 0}
 
 .about{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:center}
@@ -119,7 +119,9 @@ footer small{display:block;margin-top:60px;opacity:.6}
   nav ul,nav ul:last-child{justify-content:center;gap:18px}
   .logo{order:-1}
   .hero{grid-template-columns:1fr;padding:44px 24px 50px}
-  .desk{min-height:520px}
+  .desk{min-height:0;display:grid;gap:34px;padding-top:10px}
+  .polaroid{position:relative;left:auto;top:auto;width:58%;margin:0 auto}
+  .formpaper{position:relative;right:auto;top:auto;width:100%}
   .about{grid-template-columns:1fr}
 }
 </style>
@@ -148,18 +150,10 @@ footer small{display:block;margin-top:60px;opacity:.6}
       <div class="polaroid"><span class="clip" style="left:50%;top:-22px;transform:rotate(4deg)"></span>
         <div class="photo">Your photo</div></div>
       <div class="formpaper">
+        <div class="stamp"><div>JS · 27<small>HONG KONG</small></div></div>
         <h3>Field File</h3>
         <div class="row"><b>Name</b><span>Jenny Shiu</span></div>
-        <div class="row"><b>Studying</b><span>BSocSc Geography, HKU</span></div>
+        <div class="row"><b>Studying</b><span>BSocSc Geography, HKU (Class of 2028)</span></div>
         <div class="row"><b>Focus</b><span>Transport, GIS, sustainable finance</span></div>
         <div class="row"><b>Tools</b><span>QGIS, Excel, policy research</span></div>
-        <div class="row"><b>Based in</b><span>Hong Kong</span></div>
-        <div class="row"><b>Exploring</b><span>GeoAI and urban access</span></div>
-      </div>
-      <div class="stamp"><div>jennn<small>HONG KONG</small></div></div>
-    </div>
-  </header>
-</div>
-
-<div class="marquee" aria-hidden="true"><div>
-  <span>Transport<i>✦</i>GIS<i>✦</i>Sustainable Financ
+        <div class="row"><b>Based in</b><span>Hong Kong
